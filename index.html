@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ML Academy — Μάθε Machine Learning</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<button id="sidebar-toggle" class="sidebar-toggle" aria-label="Άνοιγμα μενού">☰</button>
+<div id="sidebar-overlay" class="sidebar-overlay"></div>
+<aside class="sidebar" id="sidebar">
+  <button id="sidebar-close" class="sidebar-close" aria-label="Κλείσιμο μενού">×</button>
+  <div class="logo">
+    <span class="logo-icon">🧠</span>
+    <span>ML Academy</span>
+  </div>
+  <nav id="nav"></nav>
+  <div class="progress-wrap">
+    <div class="progress-label">Πρόοδος: <span id="progress-text">0%</span></div>
+    <div class="progress-bar"><div id="progress-fill"></div></div>
+    <button id="reset-btn" class="reset-btn">↺ Reset προόδου</button>
+  </div>
+</aside>
+
+<main class="content">
+  <div id="lesson"></div>
+  <div class="lesson-nav">
+    <button id="prev-btn" class="btn btn-secondary">← Προηγούμενο</button>
+    <button id="mark-btn" class="btn btn-mark">○ Επισήμανση ως ολοκληρωμένο</button>
+    <button id="next-btn" class="btn btn-primary">Επόμενο →</button>
+  </div>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.20.0/dist/tf.min.js"></script>
+<script src="lessons.js"></script>
+<script src="playground.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

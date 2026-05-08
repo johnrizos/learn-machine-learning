@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -e \"const fs=require\\('fs'\\); const code=fs.readFileSync\\('./lessons.js','utf8'\\); eval\\(code\\); console.log\\('OK — ' + LESSONS.length + ' lessons loaded'\\); LESSONS.forEach\\(\\(l,i\\)=>console.log\\(' ' + \\(i+1\\) + '. ' + l.title\\)\\);\")",
+      "Bash(node --check lessons.js)",
+      "Bash(node -e \"globalThis.LESSONS=null; const fs=require\\('fs'\\); \\(0,eval\\)\\(fs.readFileSync\\('./lessons.js','utf8'\\)\\); console.log\\('Loaded', LESSONS.length, 'lessons:'\\); LESSONS.forEach\\(\\(l,i\\)=>console.log\\(' ' + \\(i+1\\) + '. ' + l.title\\)\\);\")"
+    ]
+  }
+}
